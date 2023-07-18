@@ -1,8 +1,8 @@
-
+<p dir='rtl' align='right'>
 # سلام سید خدا
 
-<b dir="rtl" direction="rtl" style="text-align:right;color:blue"> ggg </b>
-<p dir='rtl' align='right'>test</p>
+
+
 بخش های بسیار کوچک و فانکشن ها را با این روش تست می کنیم .
 
 در این روش ، ورودی و خروجی و نتیجه ی فانشکن را از قبل مشخص می کنیم و تست را اجرا می کنیم .
@@ -36,3 +36,5 @@
 
 ***
 > 1. * 
+
+</p>
