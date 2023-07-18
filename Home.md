@@ -1,7 +1,7 @@
 
 # سلام سید خدا
 
-<b> ggg </b>
+<b dir="rtl" direction="rtl" style="text-align:right;color:blue"> ggg </b>
 
 بخش های بسیار کوچک و فانکشن ها را با این روش تست می کنیم .
 
