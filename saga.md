@@ -1,3 +1,5 @@
+<div dir='rtl' align='right'>
+
 ## دیستریبیوت ترنس اکشن ها
 در معماری database per service باید از یکی از الگو های زیر استفاده کنیم
 
