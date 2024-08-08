@@ -1,3 +1,5 @@
+<div dir='rtl' align='right'>
+
 سالید مجموعه اصولی است که اسکوپ آن پایین تر از معماری و در سطح ماژول است
 
 # Single Responsibility

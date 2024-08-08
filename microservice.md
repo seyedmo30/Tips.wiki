@@ -1,3 +1,5 @@
+<div dir='rtl' align='right'>
+
 ### Core Services
 
 + **API Gateway**

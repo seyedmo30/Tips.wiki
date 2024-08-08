@@ -1,3 +1,5 @@
+<div dir='rtl' align='right'>
+
 گرفتن بکآپ 
 
 pg_dump -h 192.168.13.29 -U amir_sh  -Fc -f /var/backups/db/tootia-$(date +%Y-%m-%d).sql reports_csf

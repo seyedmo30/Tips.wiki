@@ -1,3 +1,5 @@
+<div dir='rtl' align='right'>
+
 چیزایی که باید رو vscode نصب شه :
 
 Git Graph  ----   ext install mhutchie.git-graph

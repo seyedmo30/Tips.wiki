@@ -1,3 +1,5 @@
+<div dir='rtl' align='right'>
+
 # network
 
         sudo lsof -t -i:8000    //مشاهده PID روی پورت

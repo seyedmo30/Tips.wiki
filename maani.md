@@ -1,3 +1,5 @@
+<div dir='rtl' align='right'>
+
 #dns remote
 10.12.0.1
 
