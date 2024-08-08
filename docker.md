@@ -1,3 +1,5 @@
+<div dir='rtl' align='right'>
+
     sudo docker run یا pull نام ایمیج
 
 دانلود و اجرای ایمیج 

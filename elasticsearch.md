@@ -1,3 +1,5 @@
+<div dir='rtl' align='right'>
+
 تعداد داکیومنت های ایندکس
 
 http://localhost:9200/exploit/_count

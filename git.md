@@ -1,3 +1,5 @@
+<div dir='rtl' align='right'>
+
 ### merge vs rebase
 توجه شه که هیچ ربطی به کانفلیت ندارن اینا
 

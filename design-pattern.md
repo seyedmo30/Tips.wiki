@@ -1,3 +1,5 @@
+<div dir='rtl' align='right'>
+
 راه کار هایی اثبات شده برای بهتر کردن و خوانا کد زدن 
 
 # Creational Patterns

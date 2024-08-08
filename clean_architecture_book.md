@@ -1,3 +1,5 @@
+<div dir='rtl' align='right'>
+
 #### معماری و دیزاین ها
 
 + package-oriented design pattern

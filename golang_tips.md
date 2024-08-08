@@ -1,3 +1,6 @@
+<div dir='rtl' align='right'>
+
+
 ### PREAPARED_STATEMENT
 
 این روش برای پرفورمنس و حمله  SQL injection attacks محافظت می کند ، اما خیلی از کتابخانه ها و orm ها پشتیبانی نمی کنند ، مثلن نمی توان dynamic array  استفاده کرد همچنین از فانکشن های خوب sqlx دیگه نمی شه استفاده کرد
